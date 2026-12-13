@@ -1,0 +1,12 @@
+{
+  "expires_at": "2026-12-27",
+  "format": "hcct-registry-manifest/2",
+  "generated_at": "2026-12-13T15:06:47Z",
+  "issued_at": "2026-12-13",
+  "key_id": "hcct-master-registry-2026-12",
+  "prefix_len": 1,
+  "product": "master",
+  "signature": "yz2VktF_LcnpAd59ufeRy3Y7V1Cu9ybk4Q2PY4Tpm3NnNQayEy6FL6YydDGeMs2Tvs619LRD1mOePgZdrwkNfQ",
+  "total_entries": 3,
+  "version": 1
+}

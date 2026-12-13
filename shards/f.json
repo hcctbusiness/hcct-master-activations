@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2027-12-13",
+      "h": "fd040b99e154772f596794cd1abec6bdbbf6fdaa804e8b689c3144e7a06afdf2",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-master-registry-2026-12",
+  "prefix": "f",
+  "product": "master",
+  "registry_version": 1,
+  "signature": "xpYNiYopiF9hjkZFVZZs6URNXf3uyY35EhvuiFpML1lZ6SDs2ieL_Xj0eOU2JLkC9TtjAvn1Mm9uxNb7z6UbRQ",
+  "version": 1
+}
