@@ -4,7 +4,7 @@
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "a",
   "product": "master",
-  "registry_version": 1,
-  "signature": "2d7q82OdkTLfsOEs9gtz6dnpZHDhGiO_2yO7pS0RPr8XUCKt7eC3oCzq_tMD4vv2NOlsA3ivApsYKXrWMxgGaQ",
-  "version": 1
+  "registry_version": 2,
+  "signature": "7PDVUZnjPt6fBzHvv-soi5a1a7NicMmI8hndAZVhB31qyPTWcwX-xQdrzEzXuOLBPk2cN-CR5vyiqojTQyvhDw",
+  "version": 2
 }
