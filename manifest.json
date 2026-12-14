@@ -1,12 +1,12 @@
 {
   "expires_at": "2026-12-28",
   "format": "hcct-registry-manifest/2",
-  "generated_at": "2026-12-14T01:22:16Z",
+  "generated_at": "2026-12-14T08:54:39Z",
   "issued_at": "2026-12-14",
   "key_id": "hcct-master-registry-2026-12",
   "prefix_len": 1,
   "product": "master",
-  "signature": "AiNxGZMCN10i0iYxrRG1ROnMwfNuo57PYHS_6jrvh4Epwfih-YSMciBmRAZODXJke4Bv0W_Sssu2uF3Ic6k2JQ",
-  "total_entries": 3,
-  "version": 2
+  "signature": "B-005pOIcHSJG4WgUXcZXupgaLJBDRG-t4IqyT-dId9B8xIauLsS3YKIgVockgMpqb2FqrFwNYMrDizWhpgiWQ",
+  "total_entries": 1024,
+  "version": 3
 }

@@ -1,10 +1,488 @@
 {
-  "entries": [],
+  "entries": [
+    {
+      "e": "2026-01-01",
+      "h": "b00b88bc0e2af333ff0640a47eac443a1ad8b12193c427ca27fd56d4aac3ee65",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b040b83eddeb872550c9d5e2b49fca781b65b75521d1b3143c2889e4a26268ad",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b0aa5e6b4a2309e8d3ee108590230f369d1369b6e43c773612301eb2e9fdb828",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b0b135167de1947d30e2dbb4584c7239953c8dc20a89b4b5714aa4cf6669a952",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b143e17fa7a68e9139b5c85d7e6becfc049889f05f9ffb148b16269b68d0cc91",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b165911a55405dc575c45ee18f1ce05101df5c88061333ba1f21ff9f245a30db",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b1d604fbcdf611c3b9a57205df9b77609f2d200a07b3ec5a9d9c1b69aa155d0c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b27a8753cd048845aee7b90af186a6dd52f6b53cc298c0b167ae9b5058b272b7",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b2fc64587b2c4e2e4f43a9bbd32cb79201e9fd0ad940f68761343ace8b187924",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b3eed7767800b5d1fe9ac5c9b0d0d578089af165330534010e1d9693291718a3",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b4357c8f1f6451f2ee1d42ea5a42b7f50ce2e32775a8cb8a0d3fcc6345884611",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b4dccfc5f6ad318d5840da34fd4c8f358c423e96a4dedbe2943fc0400e5eca28",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "b51c620cad0bc55cf37c83c719fffae35cf0ceee02571e051ca4d7dcf9a825bf",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b5a8ca1bd91e439259c34317272cd21c4e56efc83a0f242e668137d6be6c8ce4",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b5d57e3d93116e324574277767dd7c9335af5eb5863b12571b7a39b92892a47e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b5fecbb2745bf497bd8d53d4c3d3386c218386cdfd2df93049d023881b1af81f",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b60224a00cc06195e1e1509e89b656d4f40a6aeed075872f79da3936abd15d79",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b62357b32f15320abcdcd637811765d5f37603c45a4609795ad15450dc491a5c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b65988ac2ead98c1ac683399e6c6571dbf0ac69dd4896609bc14773cc75f09ce",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b67da03d7bda0265db56a9eec679015c5a913be7a60b78a8e71ce2194b26e93e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "b69b927cc39e1a5b9af3e5f80fc2c2f86b653e0cdd9f990d36374993428c2c39",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b6e7c962bc2dd8d38477a1af9279a3fbb12b8e284ee737de0886d1dfc51fa686",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b777ab6d660ddf66f9df786927fe7e04273b029b5d98611c5742273193887681",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b7bc8365b1eb7b97cefeec8ed75794514e7f7913eb3c1b7f0348306cf4229c7e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b8078aff47db68bb98009adc1dab60690f58024a5a5fb913f160e963af221071",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b857c61a60f876f9f3e072a479231ce41ffbe8de14542313e6f65f42dd631a2f",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b88936a644c60dcbe61ae3c1666c9b5e0db1dfcc873de062e2dcadf3cb0e0e77",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b8e8de2e351d7558be3d7e3b6019aab2fd40b979928fae8458fb19bb7ab7030a",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b9091175904a21e61ef0fff37671e4da3b39353cf48387ae26f23cda0ce1769d",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b975f73f1ebbb6abd8b681cb09967228ad719ee039de322f5b2e2a78368efa3e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b9ae36c1ed48557a205cb693d634055065e2170efbec3a2bf7af46ae7f5c9edc",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "b9d8830906667a0d8786bffab15189eb3c7e4940244f62f68b9aba39655490ff",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "b9dcd250822ed92d86847bab0a9c15826a38ad4c543e8f8af7cd44cb374cd0c3",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "ba7c74b129f7091d7538466834139fcde9e78559d3b8c2cf82be6de7c4be9b18",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bae9ae396157de4feceffa2bba9f6a4184f31e8b5d3a2d47558f9daaeda7787e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bba3da30a5b3c940a71a919381c748ffc94d994404dbf6050c0b063cf9e2fa9e",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bbceb3149e0580a11414788395bfbb6cc4b853a98c063c88c18735a6c9462330",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bc3d9f7efb13d2c5be95cc101205a2663abc3d90afd66bf320f2202dae03c32c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bc65d07c8860c1a1c8b4b835adda571a239bef1bcf1807f3382896c43d809350",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bc7e84eb1219f31fa2f299a250234bf3d6701101e0a7459148314c456e872fb5",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bc9c27902fe092260e771fba762aeea4f67489e262eab6acf6b123e3c40dacb4",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bccf02d957d5c8a9438e4a57e227794ca7444020954d39e966c599af1b55a812",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bd2c667470ffc7e32ab45441f461f4b5481f8e352f14191ec058bb97b9a3b103",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bd32b896dc4d5d446080c584a21b5876e5b8a1edf2ff16544274fb4d25ea88ff",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bd400d22afe3e9c8e226cf24cbe307c2be79f92eb041c301734d288afd77dac1",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bd5e9da72f5e67e3a285d390f9369d888a907191493bccc2f2d7c2477089e289",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bde3b104eb30a213b7be9569dd216f4e73bf470d0d5e9161aa29c54c261a2035",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "beae70a385dcd8bc14a13cba93c7c909047bfa85c84ddc6705a8b4a9c08ed0c8",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bee2ddbaa5d09224ad3d81b1da0d48b2f866a91ea7a6a4aa483c3fa231771d2f",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bf50ec2231bb0ee1083527a179cf0935116d0ac56c2ad23a65a28e4c5aef3060",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bfbb809fc36c8ed27e1238fa3d9bc7c62c498d99c1d23764fbb3e742f5d4c386",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "bfd199a3ca587c2a85f9382674b90aaebce410b11fadc2beb8decb23e39e7963",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "bfe21352bf5f4c50f9b0cbb35a1dfbfbffc6985f4b833c23954cc142b474f2d6",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    }
+  ],
   "format": "hcct-registry-shard/2",
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "b",
   "product": "master",
-  "registry_version": 2,
-  "signature": "cCkj5rSuzBtF3eymx_wrRP6SJcPO5-Sfvbte_ummDw0tRx1_xiNY3-RfUiKmM_CWnR97bkcLoGRY60Ra8oSsDw",
-  "version": 2
+  "registry_version": 3,
+  "signature": "XiL1kPguVuCIlPbezjyg7pdfka7rLQi6ImYJp24f_fp_Q6k2froelv8e_kfdchHK7tjLf2ZNqTJDl84WyJe8sA",
+  "version": 3
 }
