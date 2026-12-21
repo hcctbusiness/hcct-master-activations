@@ -65,15 +65,6 @@
     },
     {
       "e": "2027-12-13",
-      "h": "e2abd17977488c7535b299d90c4758dfcebba57fe4624b9659d87332877a14f8",
-      "m": "",
-      "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
       "h": "e2c7ccaa545e240659347bef78ffbe5b455e07d6797d1a23a3ea64e166c4484a",
       "m": "",
       "n": null,
@@ -226,8 +217,8 @@
       "x": 0
     },
     {
-      "e": "2027-12-13",
-      "h": "e768f365527bc2412bd90d9353de0b939feb80109195033bcea2f26eaa5c8192",
+      "e": "2027-03-31",
+      "h": "e76a5d351ab4b2aec8d7cd7a167048b77fe4946840b76613a290579879741ad6",
       "m": "",
       "n": null,
       "s": "a",
@@ -235,8 +226,8 @@
       "x": 0
     },
     {
-      "e": "2027-03-31",
-      "h": "e76a5d351ab4b2aec8d7cd7a167048b77fe4946840b76613a290579879741ad6",
+      "e": "2027-12-13",
+      "h": "e774ff53c015624985ddeaca740c8d9e6b434c810643dccfbce65bc7ab6cbe9a",
       "m": "",
       "n": null,
       "s": "a",
@@ -379,6 +370,15 @@
       "x": 0
     },
     {
+      "e": "2026-01-01",
+      "h": "ebeddfdf53798dea18e9955a2d829a197dd77ecf608458080dad220a229d387a",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
       "e": "2027-03-31",
       "h": "ec1b0377683b1acf9f02f2fb4892c82ff5b312328dddba3ea2b1a4f629963173",
       "m": "",
@@ -458,13 +458,22 @@
       "s": "a",
       "t": "STD",
       "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "ef725f9b1195067b70f17f55e96e7815cea9525443fb78dc8acbb7a7cb85ffe7",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
     }
   ],
   "format": "hcct-registry-shard/2",
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "e",
   "product": "master",
-  "registry_version": 4,
-  "signature": "F-znnJE1Ri1XcnnXsJvZBEtPCHb8NLB88qzWR7JAco46t9Rj0hQROgmggrDVVF2EC_N2Pam1pm5CzPi65jVLcQ",
-  "version": 4
+  "registry_version": 5,
+  "signature": "UelSAWKLvkPpRFq5bFGxHYH-oZ8u_umTE7lUXgpA-nMkbmAzQwUbEOfRBqdjadFJjzchYr7PnlQiqsawIp86oQ",
+  "version": 5
 }

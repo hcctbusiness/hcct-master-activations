@@ -56,15 +56,6 @@
     },
     {
       "e": "2026-01-01",
-      "h": "021e3ddcba5d7e003e81860c25961368781ed017fd6bab761ab5ae6710dbc4c8",
-      "m": "",
-      "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
-      "e": "2026-01-01",
       "h": "02245e2b607fb5461f729964148654200c2c4bd591126a6a1bb761d93f0fb869",
       "m": "",
       "n": null,
@@ -77,7 +68,7 @@
       "h": "022e9df362ee3b9de853c45730ed655a5ed97b1d725ad39301d2af3d8eed702f",
       "m": "",
       "n": null,
-      "s": "r",
+      "s": "a",
       "t": "STD",
       "x": 0
     },
@@ -177,6 +168,15 @@
       "m": "",
       "n": null,
       "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "04b888e57ad27fc2d94430721702b942b17fcf3d5bb5b0fdc8b00bf78f020f64",
+      "m": "",
+      "n": null,
+      "s": "r",
       "t": "STD",
       "x": 0
     },
@@ -291,15 +291,6 @@
     {
       "e": "2026-01-01",
       "h": "07ac906a6dd18cfd0dc8b485344cdf2d570e4eae7bd9ada74d4d3a2e6728be6f",
-      "m": "",
-      "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
-      "e": "2026-01-01",
-      "h": "07ffb115a9fe8625392156e799fbb54b5d4ac9818423452c60837a703007839e",
       "m": "",
       "n": null,
       "s": "a",
@@ -455,7 +446,7 @@
       "h": "0d4698284395a8eaf6695df881f6bacce777335aad696e28fbf3c11d582de3ea",
       "m": "",
       "n": null,
-      "s": "r",
+      "s": "a",
       "t": "STD",
       "x": 0
     },
@@ -536,7 +527,7 @@
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "0",
   "product": "master",
-  "registry_version": 4,
-  "signature": "em0yKHum4MQk_6O8F9Kj_pr-v_qAFfiA7j3WXzmz19JpihA-6LqI42rBSSwwSfH3VK1g6mNyYUshAYCwahVGQA",
-  "version": 4
+  "registry_version": 5,
+  "signature": "SIQaSgGQBYcQErcvRfqSvFG7yLDmyktQd7LeQvhGwhk9aMVmAXV3R6mCs5ne6GI2KrvHmb0k8-OgUsYCeWcW1w",
+  "version": 5
 }

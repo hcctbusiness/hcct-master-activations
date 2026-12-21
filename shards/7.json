@@ -208,29 +208,11 @@
       "x": 0
     },
     {
-      "e": "2027-03-31",
-      "h": "757b68cef6c0cc0ce02c2f4f7dd8d65873e81b4dfe6806c06a9356f4566bc62e",
-      "m": "",
-      "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
       "e": "2027-12-13",
       "h": "759a97908a1ea4cfbe555b24dabe99d926fe7a31a990039ced094e155ec040b2",
       "m": "",
       "n": null,
       "s": "r",
-      "t": "STD",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
-      "h": "75d99dc8da27c57141075a0e691b600d0b4baaba949121199fc72e2f35ea67b0",
-      "m": "",
-      "n": null,
-      "s": "a",
       "t": "STD",
       "x": 0
     },
@@ -284,7 +266,7 @@
       "h": "76cd0114970d87cba00a8fe234c6f0b6775b067f9e31a6e63d7d47466be96f6f",
       "m": "",
       "n": null,
-      "s": "a",
+      "s": "r",
       "t": "STD",
       "x": 0
     },
@@ -325,15 +307,6 @@
       "x": 0
     },
     {
-      "e": "2027-12-13",
-      "h": "7797ffd7607a6cb81442be7fce63d600eef0289d254ec08b2ff4bf2b85b35f66",
-      "m": "",
-      "n": null,
-      "s": "r",
-      "t": "STD",
-      "x": 0
-    },
-    {
       "e": "2027-03-31",
       "h": "77cd107d163de2c17d65357be4d0aa1e2a5dc8806d1cc38f7180edc016637464",
       "m": "",
@@ -347,16 +320,7 @@
       "h": "7805ca20084a1fcdb12926c849864d271f48734cc21387da8e6b9abe08618fa6",
       "m": "",
       "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
-      "h": "786b3b9f6d30d85b5d0fc24dcec414bbcc73079422358560624e2cf3d41f4b86",
-      "m": "",
-      "n": null,
-      "s": "a",
+      "s": "r",
       "t": "STD",
       "x": 0
     },
@@ -572,7 +536,7 @@
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "7",
   "product": "master",
-  "registry_version": 4,
-  "signature": "hGcdDvQn5ocfmIOQPubV3g4aprWf1uc3-MQVm6ssPj9bGgcdmho_bIPv7A6TcCDp56POaOSZlruwQ6eJfDFg6Q",
-  "version": 4
+  "registry_version": 5,
+  "signature": "u13Dnnsgo2YkFZF06UaL1P8-ICJumaLLpNM2Eo7kjbs2WmKOpO97Uf_7LG8aXjqs3G4CF0n1ihWG5JBBZXg9kg",
+  "version": 5
 }

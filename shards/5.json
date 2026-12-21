@@ -199,15 +199,6 @@
       "x": 0
     },
     {
-      "e": "2027-12-13",
-      "h": "54bf9f6803f38ba83c9fce49e562621e532b492a310f23b019f638811260da59",
-      "m": "",
-      "n": null,
-      "s": "r",
-      "t": "STD",
-      "x": 0
-    },
-    {
       "e": "2026-01-01",
       "h": "54cf0e77943c326b639543a9098ac8574a94b53df7403def10c3140dbb280a3d",
       "m": "",
@@ -487,15 +478,6 @@
       "x": 0
     },
     {
-      "e": "2027-12-13",
-      "h": "5c9dbe5cd5b1bf61e8c1b2c0caaf3a6308188702a03d89f0caf78a42372e0538",
-      "m": "",
-      "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
       "e": "2027-03-31",
       "h": "5cd8798654749a3c306ac4ae46f0ea7f369b06f482d768d775a000fb354f9fa4",
       "m": "",
@@ -516,15 +498,6 @@
     {
       "e": "2027-03-31",
       "h": "5d0b9752a92e49f083d3fb2ba284cdfa832c67d71dd08bcd8aba91676586daf8",
-      "m": "",
-      "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
-      "h": "5d51f5fb76fc445b9106ac78351178e6c373fbca2ab4a6f26c256f2964ae6aaa",
       "m": "",
       "n": null,
       "s": "a",
@@ -596,7 +569,25 @@
     },
     {
       "e": "2026-01-01",
+      "h": "5f78cc6b9de360bb06838ea1539371959b0ff2f18ec266965ade6adb4ee7fae7",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
       "h": "5fa4975308d732e005e715437f81d4793db38a402cc6e3d6681e0e30aae0a837",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "5fbe5f9ade53ddfcf6da79dddac48b1e4e5a98dd61384f76a7e6a265d05e8a5a",
       "m": "",
       "n": null,
       "s": "a",
@@ -617,7 +608,7 @@
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "5",
   "product": "master",
-  "registry_version": 4,
-  "signature": "LlYFOu-XnB0kRD5ZqiMHU_Bhuy5KrH0P0eirK6Kusk5kHOgA9ynkfZxvS28sSxtIyy-CAFFbdT3uVKu_U6Lseg",
-  "version": 4
+  "registry_version": 5,
+  "signature": "H2HGk7E1ynR30Xg0sjXDggZWckt1gLoXiLPaIPK1kOx_aOoobT9SlIghFPOmprQ7wjhuudyEfadIpNYalssSCw",
+  "version": 5
 }

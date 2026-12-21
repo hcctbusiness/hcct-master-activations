@@ -136,6 +136,15 @@
       "x": 0
     },
     {
+      "e": "2027-12-13",
+      "h": "65b1abe7f24362a30a27477242bcdb98e17e3b5d7a46b208df97f8afa7241615",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
       "e": "2026-01-01",
       "h": "65df2ab6fd9b20121f69e94aa86ce35c19fdf180e0498a8613dfadc30fcdd77a",
       "m": "",
@@ -176,7 +185,7 @@
       "h": "66bfffeee7a1e027ec436ce693e7c0c770c797f42580698e3b13f54b88c897e1",
       "m": "",
       "n": null,
-      "s": "r",
+      "s": "a",
       "t": "STD",
       "x": 0
     },
@@ -218,6 +227,15 @@
     },
     {
       "e": "2027-12-13",
+      "h": "6793041a57aae7b02246f846a8ac7cd4a4f5f3e7831cc9c3f2ef7684d84da47f",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
       "h": "67a3d6a8cf490b8fdcadceaed2c445500d52d70ee7879d3d662b7f4f9f64652f",
       "m": "",
       "n": null,
@@ -237,6 +255,15 @@
     {
       "e": "2026-01-01",
       "h": "68537690d82e6a0f008d309be1e2c719e0500cf59e9c42f8ef994f5924cf65f5",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
+      "e": "2027-03-31",
+      "h": "6879e868e6c302c6679c261769fb824e07d972a65670af5b91d2d7f9597c295c",
       "m": "",
       "n": null,
       "s": "a",
@@ -336,15 +363,6 @@
     {
       "e": "2026-01-01",
       "h": "6c834931a0a0fee34dd7e7a4ed5e0ea6bf33cf30beee686f6721568cd31657fa",
-      "m": "",
-      "n": null,
-      "s": "a",
-      "t": "STD",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
-      "h": "6ca847d2cab23da0916930c3250c75e8650724af8cb29a31e3bb21b5fd374a15",
       "m": "",
       "n": null,
       "s": "a",
@@ -464,7 +482,7 @@
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "6",
   "product": "master",
-  "registry_version": 4,
-  "signature": "Lm-doqzqElxpHcoIQY33-jVKbpaNEndP564IVApUErFI0Yvm5ezH-sVJaTzvBOkdXT_D1y_Rvd3Hfyqy6LOL-Q",
-  "version": 4
+  "registry_version": 5,
+  "signature": "CtIJFbuQp_Aga9qNVLdlLYimuz-c05HvP-0XEVT5g05jip8LgstEXDWtfyJSoX2Lw5pL97sxQD2q5Hg4odJLRg",
+  "version": 5
 }

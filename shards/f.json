@@ -343,6 +343,15 @@
       "x": 0
     },
     {
+      "e": "2027-12-13",
+      "h": "fa49d7d1fe5c68a88c8dd64085f513eff38ec02d7070af1e89574da7211c833a",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    },
+    {
       "e": "2026-01-01",
       "h": "fa8eaa34de9e047a0659fda2de5c46aee4d201df9b543f7fedab69726266ac8a",
       "m": "",
@@ -563,7 +572,7 @@
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "f",
   "product": "master",
-  "registry_version": 4,
-  "signature": "O6opyC7U6w_-_04ErnHG3_nQ_c-pI4kmRKhg5VhgAep7hHQps6_ZZJ-B6jXLumOtYMP_mIdW6_c-_orh6GhduQ",
-  "version": 4
+  "registry_version": 5,
+  "signature": "ghjIsLkcnMf7KI5r63B34o1Dkj4i12tqhV8C7NpoRXFsdfjSGiLk-kzUqPK7YOXZb2s1m4o7x_ALJGj81NzzXw",
+  "version": 5
 }
