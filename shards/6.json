@@ -10,6 +10,15 @@
       "x": 0
     },
     {
+      "e": "2027-12-13",
+      "h": "608bea32a2362dd78e11105a30a53f21335ae1a4faeda1d9985f5d9bf0e3bb8c",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "STD",
+      "x": 0
+    },
+    {
       "e": "2026-01-01",
       "h": "6126213b3df83e1d7dc176db047c1f4aa0f88f81de4a5f9f48514d2aba385552",
       "m": "",
@@ -257,7 +266,7 @@
       "h": "68537690d82e6a0f008d309be1e2c719e0500cf59e9c42f8ef994f5924cf65f5",
       "m": "",
       "n": null,
-      "s": "r",
+      "s": "a",
       "t": "STD",
       "x": 0
     },
@@ -433,15 +442,6 @@
       "x": 0
     },
     {
-      "e": "2027-12-13",
-      "h": "6ea98f9cae0e4befa2328c1320e148f810c94fa71f2d2b98b136130f48f6fecc",
-      "m": "",
-      "n": null,
-      "s": "r",
-      "t": "STD",
-      "x": 0
-    },
-    {
       "e": "2026-01-01",
       "h": "6f24298fdce351c3236f65512e06777deb6ae9b06877a3ef7727345932cb78de",
       "m": "",
@@ -482,7 +482,7 @@
   "key_id": "hcct-master-registry-2026-12",
   "prefix": "6",
   "product": "master",
-  "registry_version": 5,
-  "signature": "CtIJFbuQp_Aga9qNVLdlLYimuz-c05HvP-0XEVT5g05jip8LgstEXDWtfyJSoX2Lw5pL97sxQD2q5Hg4odJLRg",
-  "version": 5
+  "registry_version": 6,
+  "signature": "t2QkQaadX5WZiRoxsE3VeAaCaPmlkLJ01zioAW5TE1YJ5C2nY3Dr8xKKL6_UFneBsbWBGwjxp9-ttqmj9Bl7VA",
+  "version": 6
 }
